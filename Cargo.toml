@@ -1,0 +1,15 @@
+[package]
+name = "simandoux-water-saturation"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Public companion for the Medium Simandoux water-saturation article"
+readme = "README.md"
+
+[[bin]]
+name = "simandoux"
+path = "src/main.rs"
+
+[lib]
+name = "simandoux_water_saturation"
+path = "src/lib.rs"
